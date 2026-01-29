@@ -1,0 +1,25 @@
+Package: lqmm2fast
+Title: Fast Multilevel Quantile Mixed Models
+Version: 0.1.0
+Authors@R: 
+    person("Domenico", "Vistocco", , "domenico.vistocco@unina.it", role = c("aut", "cre"))
+Description: Fast implementation of multilevel quantile mixed models 
+    using C++ optimization. Provides significant speed improvements 
+    over pure R implementation.
+License: GPL (>= 2)
+Encoding: UTF-8
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.3
+Depends: 
+    R (>= 4.0.0)
+Imports:
+    Rcpp (>= 1.0.0),
+    nlme,
+    stats,
+    utils,
+    parallel,
+    pbapply
+LinkingTo: 
+    Rcpp, 
+    RcppEigen
+LazyData: true
